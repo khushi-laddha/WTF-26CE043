@@ -1,0 +1,632 @@
+/* =========================================
+   GREENLEAF ORGANICS - STYLE SHEET
+   ========================================= */
+
+
+/* ---------- BODY ---------- */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #263d2b;
+    line-height: 1.6;
+
+    /* Light background */
+    background-color: #f1f7ed;
+
+    /* Very light logo in the background */
+    background-image:
+        linear-gradient(
+            rgba(241, 247, 237, 0.93),
+            rgba(241, 247, 237, 0.93)
+        ),
+        url("greenleaflogo.jpg");
+
+    background-size: 450px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+/* ---------- HEADINGS ---------- */
+
+h1 {
+    color: rgb(29, 54, 33);
+    text-align: center;
+    font-size: 44px;
+    letter-spacing: 2px;
+    margin: 10px 0;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.55);
+}
+
+h2 {
+    color: #276738;
+
+    font-size: 28px;
+
+    margin-top: 10px;
+
+    margin-bottom: 20px;
+
+    border-left: 6px solid #78a94d;
+
+    padding-left: 12px;
+}
+
+
+h3 {
+    color: #367846;
+
+    font-size: 21px;
+}
+
+
+h4 {
+    color: #4d684f;
+}
+
+
+/* ---------- HEADER ---------- */
+
+header {
+    background-image:
+        linear-gradient(
+            rgba(30, 80, 45, 0.35),
+            rgba(30, 80, 45, 0.35)
+        ),
+        url("headerback.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    text-align: center;
+    padding: 30px 20px 22px;
+    border-bottom: 5px solid #9fbd61;
+    box-shadow: 0 5px 18px rgba(0,0,0,.20);
+}
+
+
+/* ---------- HEADER LOGO ---------- */
+
+header img {
+    display: block;
+
+    margin: 0 auto 15px;
+
+    width: 200px;
+
+    height: 200px;
+
+    object-fit: contain;
+
+    background-color: white;
+
+    padding: 8px;
+
+    border: 4px solid #d8e9a8;
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.25);
+}
+
+
+header h1 {
+    margin-top: 15px;
+}
+
+
+header h2 {
+    color: rgb(29, 54, 33);
+
+    border: none;
+
+    padding: 0;
+
+    margin: 5px 0;
+}
+
+
+/* ---------- NAVIGATION ---------- */
+
+nav {
+    max-width: 900px;
+
+    margin: 20px auto 0;
+
+    padding: 12px;
+
+    background-color: rgba(15, 58, 31, 0.96);
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 4px 12px rgba(0, 0, 0, 0.20);
+}
+
+
+nav a {
+    display: inline-block;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    padding: 8px 18px;
+
+    margin: 3px;
+
+    border-radius: 20px;
+
+    transition: all 0.3s ease;
+}
+
+
+nav a:hover {
+    background-color: #a4c76b;
+
+    color: #183b25;
+
+    transform: translateY(-2px);
+}
+
+
+/* ---------- MAIN ---------- */
+
+main {
+    max-width: 1100px;
+
+    margin: 30px auto;
+
+    padding: 0 20px;
+}
+
+
+/* ---------- SECTIONS ---------- */
+
+section {
+    background-color: rgba(255, 255, 255, 0.97);
+
+    margin: 30px 0;
+
+    padding: 30px;
+
+    border-radius: 16px;
+
+    border: 1px solid #d4e4ce;
+
+    box-shadow:
+        0 5px 18px rgba(42, 82, 48, 0.12);
+
+    transition: all 0.3s ease;
+}
+
+
+section:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 9px 25px rgba(42, 82, 48, 0.17);
+}
+
+
+/* ---------- HOME ---------- */
+
+#home {
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #eef7e9
+        );
+
+    border-top: 6px solid #5d9547;
+}
+
+
+#home h2 {
+    display: inline-block;
+
+    border-left: none;
+
+    border-bottom: 3px solid #8db45b;
+
+    padding: 0 15px 8px;
+}
+
+
+#home p {
+    max-width: 850px;
+
+    margin: 12px auto;
+
+    font-size: 17px;
+}
+
+
+/* ---------- ABOUT ---------- */
+
+#about {
+    background-color: rgba(255, 255, 255, 0.98);
+}
+
+
+#about article {
+    background-color: #f4faef;
+
+    border-left: 5px solid #6da34e;
+}
+
+
+/* ---------- ARTICLES ---------- */
+
+article {
+    background-color: #f8fcf6;
+
+    margin: 20px 0;
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    border: 1px solid #d5e5cf;
+
+    box-shadow:
+        0 3px 10px rgba(50, 90, 50, 0.08);
+
+    transition: all 0.3s ease;
+}
+
+
+article:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 8px 20px rgba(50, 90, 50, 0.17);
+}
+
+
+/* ---------- MISSION / ASIDE ---------- */
+
+aside {
+    max-width: 1000px;
+
+    margin: 25px auto;
+
+    padding: 22px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #eef7e8,
+            #dceccf
+        );
+
+    border-left: 6px solid #579341;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 4px 12px rgba(50, 90, 50, 0.12);
+}
+
+
+aside h3 {
+    margin-top: 0;
+
+    color: #286239;
+}
+
+
+/* ---------- PRODUCTS ---------- */
+
+#products {
+    background-color: rgba(255, 255, 255, 0.98);
+}
+
+
+#products article {
+    display: inline-block;
+
+    vertical-align: top;
+
+    width: 29%;
+
+    min-height: 330px;
+
+    margin: 1%;
+
+    box-sizing: border-box;
+
+    text-align: center;
+}
+
+
+#products article h3 {
+    color: #286b3b;
+}
+
+
+#products article img {
+    width: 180px;
+
+    height: 150px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+
+    border: 3px solid #80a957;
+
+    padding: 5px;
+
+    background-color: white;
+
+    transition: transform 0.3s ease;
+}
+
+#products article img:hover {
+    transform: scale(1.06);
+}
+
+/* ---------- LISTS ---------- */
+ul {
+    padding-left: 30px;
+}
+
+li {
+    margin: 8px 0;
+    color: #36553d;
+}
+
+li::marker {
+    color: #5d9547;
+}
+
+/* ---------- SERVICES ---------- */
+
+#services {
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #eff8eb
+        );
+}
+
+#services article {
+    border-top: 4px solid #6ca34d;
+}
+
+#services article h3 {
+    color: #286b3b;
+}
+
+/* ---------- FEATURED SECTION ---------- */
+
+section:not([id]) {
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #edf6e8
+        );
+}
+
+section > img {
+    max-width: 100%;
+    border: 4px solid #7fa957;
+    padding: 5px;
+    border-radius: 14px;
+    background-color: white;
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- LINKS ---------- */
+
+a {
+    color: #28713b;
+}
+
+a:hover {
+    color: #679b45;
+}
+
+/* ---------- TABLE ---------- */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow:
+        0 4px 12px rgba(50, 90, 50, 0.12);
+}
+
+th {
+    background:
+        linear-gradient(
+            135deg,
+            #286b3b,
+            #4f9554
+        );
+    color: white;
+    padding: 14px;
+    text-align: center;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #d8e6d2;
+}
+
+tr:nth-child(even) {
+    background-color: #f3f8f0;
+}
+
+tr:hover {
+    background-color: #e1efd9;
+}
+
+/* ---------- CONTACT ---------- */
+
+#contact {
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #eef7e9
+        );
+}
+
+#contact a {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+/* ---------- FORM ---------- */
+
+form {
+    margin-top: 25px;
+    background-color: #f7fbf4;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #c9ddc3;
+    box-shadow:
+        0 4px 15px rgba(50, 90, 50, 0.10);
+}
+
+label {
+    font-weight: bold;
+    color: #365b3d;
+}
+
+input,
+textarea {
+    width: 100%;
+    max-width: 600px;
+    box-sizing: border-box;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #a9c3a1;
+    border-radius: 7px;
+    background-color: white;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #57933f;
+    box-shadow:
+        0 0 7px rgba(87, 147, 63, 0.30);
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* ---------- SUBMIT BUTTON ---------- */
+
+button {
+    background:
+        linear-gradient(
+            135deg,
+            #286b3b,
+            #57933f
+        );
+
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+button:hover {
+    background:
+        linear-gradient(
+            135deg,
+            #57933f,
+            #78a94d
+        );
+    transform: translateY(-2px);
+    box-shadow:
+        0 5px 12px rgba(40, 107, 59, 0.30);
+}
+
+/* ---------- FOOTER ---------- */
+
+footer {
+    background:
+        linear-gradient(
+            135deg,
+            #123b23,
+            #286b3b
+        );
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    border-top: 5px solid #9dbd5d;
+    box-shadow:
+        0 -4px 15px rgba(0, 0, 0, 0.15);
+}
+
+footer pre {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    white-space: pre-wrap;
+}
+/* ---------- MOBILE / RESPONSIVE ---------- */
+@media (max-width: 800px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: block;
+        margin: 5px;
+    }
+
+    #products article {
+        display: block;
+        width: 100%;
+        margin: 20px 0;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    main {
+        padding: 0 10px;
+    }
+
+    header img {
+        width: 160px;
+        height: 160px;
+    }
+
+}
