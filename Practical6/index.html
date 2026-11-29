@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WanderGo Travels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <nav class="navbar">
+            <h2>WanderGo</h2>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#packages">Packages</a>
+                <a href="#destination-section">Destination</a>
+                <button id="themeButton">Change Theme</button>
+            </div>
+        </nav>
+
+        <div class="hero-content" id="home">
+            <p class="tagline">DISCOVER • EXPLORE • ENJOY</p>
+            <h1>Your Journey Begins Here</h1>
+            <p>Explore beautiful destinations and plan your next trip with WanderGo Travels.</p>
+            <a href="#packages" class="explore-button">Explore Packages</a>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="offer-section">
+            <div>
+                <p class="small-heading">SPECIAL OFFERS</p>
+                <h2>Travel More, Spend Less!</h2>
+                <p id="offerMessage">A new offer will appear shortly.</p>
+            </div>
+            <div class="offer-icon">✈</div>
+        </section>
+
+        <section class="destination-section" id="destination-section">
+            <p class="small-heading">PLAN YOUR TRIP</p>
+            <h2>Choose Your Destination</h2>
+
+            <div class="destination-controls">
+                <select id="destination">
+                    <option value="">Select destination</option>
+                    <option value="Goa">Goa</option>
+                    <option value="Manali">Manali</option>
+                    <option value="Jaipur">Jaipur</option>
+                </select>
+
+                <button id="saveDestinationButton">Save Destination</button>
+                <button id="clearDestinationButton" class="secondary-button">Clear</button>
+            </div>
+
+            <p id="destinationMessage" class="message"></p>
+        </section>
+
+        <section class="packages-section" id="packages">
+            <div class="section-heading">
+                <div>
+                    <p class="small-heading">EXPLORE WITH US</p>
+                    <h2>Popular Travel Packages</h2>
+                    <p>Find a destination for your next adventure.</p>
+                </div>
+
+                <button id="loadPackagesButton">Load Packages</button>
+            </div>
+
+            <div class="filter-controls">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search destination..."
+                >
+
+                <select id="sortPackages">
+                    <option value="default">Sort by price</option>
+                    <option value="low">Price: Low to High</option>
+                    <option value="high">Price: High to Low</option>
+                </select>
+            </div>
+
+            <p id="packageCount">No packages loaded yet.</p>
+            <p id="loadingMessage" role="status"></p>
+
+            <div id="packageList" class="packages"></div>
+        </section>
+
+        <section class="session-section">
+            <h2>Your Travel Session</h2>
+            <p id="sessionMessage"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>WanderGo Travels</h2>
+        <p>Explore the world, one journey at a time.</p>
+        <p class="copyright">© 2026 WanderGo Travels Pvt. Ltd.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

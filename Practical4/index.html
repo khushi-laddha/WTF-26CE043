@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Interactive Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 id="pageHeading">ShopEase Online Store</h1>
+        <nav>
+            <button id="homeButton">Home</button>
+            <button id="productsButton">Products</button>
+            <button id="themeButton">Change Theme</button>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Welcome</h2>
+            <p class="info">Explore our online products.</p>
+            <p class="info">Choose your favourite items.</p>
+            <button id="changeContentButton">Change Content</button>
+            <button id="changeStyleButton">Change Style</button>
+        </section>
+
+        <section id="productSection">
+            <h2>Products</h2>
+            <ul id="productList">
+                <li>Mobile Phone</li>
+                <li>Headphones</li>
+            </ul>
+            <button id="addButton">Add Product</button>
+            <button id="replaceButton">Replace First Product</button>
+            <button id="removeButton">Remove First Product</button>
+        </section>
+
+        <section>
+            <h2>Product Image Preview</h2>
+            <input type="file" id="imageInput" accept="image/*">
+            <p id="imageMessage">Choose an image to preview it.</p>
+            <img id="imagePreview" alt="Selected product preview">
+        </section>
+
+        <section>
+            <h2>Keyboard and Form Events</h2>
+            <label>Search product:
+                <input type="text" id="searchInput" placeholder="Type a product name">
+            </label>
+            <p id="searchMessage"></p>
+            <label>Choose category:
+                <select id="category">
+                    <option value="">Select category</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Accessories">Accessories</option>
+                    <option value="Home">Home</option>
+                </select>
+            </label>
+            <p id="categoryMessage"></p>
+        </section>
+
+        <p id="feedback" role="status"></p>
+    </main>
+
+    <footer>
+        <p>ShopEase Online Store</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

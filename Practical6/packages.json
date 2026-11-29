@@ -1,0 +1,17 @@
+[
+    {
+        "destination": "Goa",
+        "duration": "3 Days",
+        "price": 5000
+    },
+    {
+        "destination": "Manali",
+        "duration": "5 Days",
+        "price": 8000
+    },
+    {
+        "destination": "Jaipur",
+        "duration": "2 Days",
+        "price": 4000
+    }
+]

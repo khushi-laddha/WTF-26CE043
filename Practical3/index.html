@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Bank Ltd. - Banking Utilities</title>
+</head>
+<body>
+    <h1>Secure Bank Ltd.</h1>
+    <p>Banking Utilities</p>
+
+    <h2>Loan Eligibility</h2>
+    <label>Age: <input type="number" id="age" min="1"></label><br><br>
+    <label>Monthly Income (Rs.): <input type="number" id="income" min="0"></label><br><br>
+    <button id="loanButton">Check Eligibility</button>
+    <p id="loanResult"></p>
+
+    <hr>
+    <h2>Simple Interest Calculator</h2>
+    <label>Principal (Rs.): <input type="number" id="principal" min="0"></label><br><br>
+    <label>Rate (% per year): <input type="number" id="rate" min="0" step="any"></label><br><br>
+    <label>Time (years): <input type="number" id="time" min="0" step="any"></label><br><br>
+    <button id="interestButton">Calculate Interest</button>
+    <p id="interestResult"></p>
+
+    <hr>
+    <h2>EMI Calculator</h2>
+    <label>Loan Amount (Rs.): <input type="number" id="loanAmount" min="1"></label><br><br>
+    <label>Annual Interest Rate (%): <input type="number" id="annualRate" min="0" step="any"></label><br><br>
+    <label>Loan Period (months): <input type="number" id="months" min="1"></label><br><br>
+    <button id="emiButton">Calculate EMI</button>
+    <p id="emiResult"></p>
+
+    <hr>
+    <h2>Account Summary</h2>
+    <label>Opening Balance (Rs.): <input type="number" id="balance" min="0"></label><br><br>
+    <label>Annual Interest Rate (%): <input type="number" id="accountRate" min="0" step="any"></label><br><br>
+    <button id="summaryButton">Generate Summary</button>
+    <p id="summaryResult"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
